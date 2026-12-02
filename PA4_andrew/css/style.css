@@ -1,0 +1,530 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+.encabezado {
+    background-color: #d9d9d9;
+    border-bottom: 1px solid #aaaaaa;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+    color: #111111;
+}
+
+.buscar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.buscar span {
+    font-size: 25px;
+    color: #111111;
+}
+
+.buscar input {
+    border-radius: 20px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+}
+
+.buscar input:focus {
+    border-color: #111111;
+    box-shadow: 0 0 0 3px #00000015;
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #111111;
+    border: 1px solid #888888;
+    padding: 9px 14px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #111111;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.banner {
+    min-height: 280px;
+    padding: 35px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background: linear-gradient(120deg, #eeeeee, #cccccc);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.banner h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+.banner p {
+    color: #444444;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.banner .btn {
+    padding: 11px 22px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.banner .btn:hover {
+    background-color: #555555;
+    transform: scale(1.04);
+}
+
+.puntos {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.puntos span {
+    margin: 0 5px;
+    font-size: 20px;
+    color: #111111;
+}
+
+.seccion {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.seccion h2 {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #111111;
+}
+
+.descripcion {
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    padding: 22px;
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.formulario label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.formulario input {
+    border: 1px solid #bbbbbb;
+    background-color: #ffffff;
+    border-radius: 4px;
+}
+
+.formulario input:focus {
+    border-color: #333333;
+    box-shadow: 0 0 0 3px #00000015;
+}
+
+.formulario button {
+    padding: 10px;
+    background-color: #111111;
+    border: none;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #555555;
+}
+
+.mensaje {
+    margin-top: 15px;
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #333333;
+    font-weight: bold;
+}
+
+.mensaje:empty {
+    display: none;
+}
+
+.hotel {
+    height: 100%;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.hotel:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px #00000020;
+}
+
+.hotel-imagen {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.hotel:hover .hotel-imagen {
+    transform: scale(1.05);
+}
+
+.hotel-imagen.imagen-error {
+    background-color: #eeeeee;
+    object-fit: contain;
+}
+
+.hotel-info {
+    padding: 15px;
+}
+
+.hotel-info h3 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #111111;
+}
+
+.hotel-info p {
+    color: #666666;
+    font-size: 14px;
+    margin: 0;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.js-animations .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.js-animations .reveal.is-visible {
+    animation: aparecer 0.8s ease forwards;
+}
+
+.hotel-contenedor.reveal.is-visible {
+    animation: aparecer 0.8s ease forwards;
+}
+
+footer {
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+footer p {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .menu a {
+        padding: 8px 11px;
+        font-size: 14px;
+    }
+
+    .buscar {
+        justify-content: center;
+    }
+
+    .banner {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .seccion h2 {
+        font-size: 24px;
+    }
+
+    .hotel-imagen {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .banner {
+        padding: 20px;
+    }
+
+    .banner h2 {
+        font-size: 27px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 6px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 7px 9px;
+    }
+
+    .formulario {
+        padding: 15px;
+    }
+
+    .hotel-imagen {
+        height: 190px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .js-animations .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.marca img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #888;
+}
+
+.logo {
+    margin: 0;
+}
+
+
+.banner-carrusel {
+    width: 100%;
+    margin-bottom: 40px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.banner-carrusel .carousel-item {
+    height: 430px;
+    position: relative;
+}
+
+.banner-carrusel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(65%);
+}
+
+.texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 550px;
+}
+
+.texto-banner h2 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.texto-banner p {
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.texto-banner .btn {
+    padding: 12px 25px;
+}
+
+@media (max-width: 768px) {
+    .banner-carrusel .carousel-item {
+        height: 300px;
+    }
+
+    .texto-banner h2 {
+        font-size: 28px;
+    }
+
+    .texto-banner p {
+        font-size: 14px;
+    }
+}
+
+.encabezado {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 10;
+}
+
+.banner-carrusel {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
+}
+
+.formulario {
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+.hotel {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.hotel:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.20);
+    transform: translateY(-8px);
+}
+
+.bloque-mv {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.09);
+}
+
+.bloque-mv:hover {
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.16);
+}
+
+.btn-dark {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+footer {
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+.mision-vision {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.bloque-mv {
+    background: #f1f1f1;
+    border: 1px solid #d5d5d5;
+    border-top: 5px solid #333;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 220px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+}
+
+.bloque-mv:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+    background: #ffffff;
+}
+
+.bloque-mv h2 {
+    color: #222;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #b5b5b5;
+}
+
+.bloque-mv p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .bloque-mv {
+        padding: 22px;
+        min-height: auto;
+    }
+}

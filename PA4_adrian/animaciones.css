@@ -1,0 +1,100 @@
+/* ===== Animaciones (se suman a style.css) ===== */
+
+/* Carrusel de Bootstrap dentro de la portada */
+.banner .carousel,
+.banner .carousel-inner,
+.banner .carousel-item {
+    height: 100%;
+}
+
+.banner .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* La imagen activa se acerca despacio mientras se ve */
+.banner .carousel-item.active img {
+    animation: acercar 8s ease-out forwards;
+}
+
+@keyframes acercar {
+    from { transform: scale(1); }
+    to   { transform: scale(1.12); }
+}
+
+/* Puntos del carrusel, en círculos como el wireframe */
+.banner .carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: transparent;
+    opacity: 1;
+}
+
+.banner .carousel-indicators .active {
+    background-color: white;
+}
+
+/* El cuadro de texto entra deslizándose */
+.banner-texto {
+    z-index: 2;
+    animation: entrar 1s ease-out both;
+}
+
+@keyframes entrar {
+    from { opacity: 0; transform: translateX(-40px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Zoom en las fotos de habitaciones */
+.zoom {
+    overflow: hidden;
+}
+
+.zoom img {
+    transition: transform 0.6s ease;
+}
+
+.hotel:hover .zoom img {
+    transform: scale(1.12);
+}
+
+/* Las tarjetas suben un poco */
+.hotel {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hotel:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Zoom en los servicios */
+.servicio {
+    overflow: hidden;
+}
+
+.servicio img {
+    transition: transform 0.6s ease;
+}
+
+.servicio:hover img {
+    transform: scale(1.12);
+}
+
+/* Quien tenga animaciones desactivadas en su sistema no las ve */
+@media (prefers-reduced-motion: reduce) {
+    .banner .carousel-item.active img,
+    .banner-texto {
+        animation: none;
+    }
+
+    .zoom img,
+    .servicio img,
+    .hotel {
+        transition: none;
+    }
+}

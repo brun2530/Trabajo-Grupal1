@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Lima - Portada Principal | Pagina web boostrap Eric</title>
+
+  <!-- CSS de Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado del proyecto -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="arriba">
+
+  <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg barra-navegacion py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="logo-marca" href="index.html">
+          <span class="icono-logo" aria-hidden="true"></span>Royal Lima
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Casa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Acerca de nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="login.html" class="btn boton-borde btn-sm">Inicia sesión</a>
+            <a href="login.html" class="btn boton-borde btn-sm">Cerrar sesión</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BARRA DE DESPLAZAMIENTO RÁPIDO CON ANCLAS -->
+    <div class="container mt-4">
+      <nav class="barra-anclas d-flex flex-wrap align-items-center gap-3" aria-label="Desplazamiento rápido">
+        <span class="fw-bold small">Desplazamiento rápido:</span>
+        <a href="#informacion" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Ir a Información
+        </a>
+        <a href="#habitaciones" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Ir a Habitaciones
+        </a>
+        <a href="#oficina" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Ir a Oficina
+        </a>
+        <a href="#beneficios" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Ir a Beneficios
+        </a>
+        <a href="#ubicacion" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Ir a Ubicación
+        </a>
+      </nav>
+    </div>
+
+    <!-- SECCIÓN INFORMACIÓN (FORMULARIO E IMAGEN PRINCIPAL) -->
+    <section class="py-5" id="informacion">
+      <div class="container">
+        <h1 class="titulo-seccion">Información</h1>
+
+        <div class="row g-4 align-items-start">
+          <!-- Formulario de reserva -->
+          <div class="col-lg-6">
+            <form class="caja-contenido p-4" action="#informacion" method="get">
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="campo-name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="campo-name" name="name" placeholder="Nombre completo" required>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="campo-email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="col-sm-6">
+                  <label for="campo-cuantas-personas" class="form-label">Cuántas personas</label>
+                  <input type="number" class="form-control" id="campo-cuantas-personas" name="cuantas_personas" min="1" max="10" placeholder="Ej. 2" required>
+                </div>
+
+                <div class="col-sm-6">
+                  <label for="campo-mascotas" class="form-label">Mascotas</label>
+                  <input type="text" class="form-control" id="campo-mascotas" name="mascotas" placeholder="¿Viajas con mascotas? (Sí / No)">
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-especificacion" class="form-label">Especificación</label>
+                  <input type="text" class="form-control" id="campo-especificacion" name="especificacion" placeholder="Tipo de habitación o cama requerida">
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-personas" class="form-label">Personas</label>
+                  <input type="text" class="form-control" id="campo-personas" name="personas" placeholder="Adultos, niños o fechas de estancia">
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn boton-principal w-100">Reservar</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Marco de imagen de cama de hotel -->
+          <div class="col-lg-6">
+            <figure class="marco-imagen mb-0">
+              <img src="imagenes/cama-suite-deluxe.jpg" alt="Cama King Size en Suite Deluxe del hotel Royal Lima">
+              <figcaption class="p-3 border-top">
+                <p class="fw-bold mb-1">Cama King Size - Suite Deluxe</p>
+                <p class="texto-secundario small mb-0">Habitación principal con vista al mar y máximo confort.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN HABITACIONES DISPONIBLES -->
+    <section class="py-5 bg-white border-top border-bottom" id="habitaciones">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+          <div>
+            <h2 class="titulo-seccion">Nuestras Habitaciones y Suites</h2>
+            <p class="subtitulo-seccion mb-0">Explora las categorías disponibles en Royal Lima y elige la ideal para tu estadía.</p>
+          </div>
+
+          <!-- Filtros de categoría con Bootstrap Tabs/Pills -->
+          <ul class="nav nav-pills filtros-habitacion gap-2" id="filtroHabitaciones" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="tab-todas" data-bs-toggle="pill" data-bs-target="#panel-todas" type="button" role="tab" aria-controls="panel-todas" aria-selected="true">Todas (6)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="tab-estandar" data-bs-toggle="pill" data-bs-target="#panel-estandar" type="button" role="tab" aria-controls="panel-estandar" aria-selected="false">Estándar y Ejecutivas</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="tab-suites" data-bs-toggle="pill" data-bs-target="#panel-suites" type="button" role="tab" aria-controls="panel-suites" aria-selected="false">Familiares y Suites</button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-content" id="contenidoHabitaciones">
+          <!-- Panel: Todas las habitaciones -->
+          <div class="tab-pane fade show active" id="panel-todas" role="tabpanel" aria-labelledby="tab-todas" tabindex="0">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-individual-estandar.jpg" alt="Habitación Individual Estándar en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Individual Estándar</h3>
+                      <span class="precio-habitacion">S/ 210 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">1–2 huéspedes · Cama Queen</p>
+                    <p class="texto-secundario small mb-3">Escritorio de trabajo, iluminación cálida, Wi-Fi de alta velocidad y desayuno buffet incluido.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Individual Estándar (Cama Queen)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-doble-ejecutiva.jpg" alt="Habitación Doble Ejecutiva en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Doble Ejecutiva</h3>
+                      <span class="precio-habitacion">S/ 290 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · 2 Camas Full</p>
+                    <p class="texto-secundario small mb-3">Ideal para viajes corporativos o estadías compartidas con amplio escritorio y zona de descanso.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Doble Ejecutiva (2 Camas Full)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-suite-matrimonial.jpg" alt="Suite Matrimonial en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Suite Matrimonial</h3>
+                      <span class="precio-habitacion">S/ 340 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · Cama Queen Ortopédica</p>
+                    <p class="texto-secundario small mb-3">Ambiente cálido y silencioso con cama ortopédica, minibar y desayuno buffet incluido.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Suite Matrimonial (Cama Queen Ortopédica)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-familiar-triple.jpg" alt="Habitación Familiar Triple en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Familiar Triple</h3>
+                      <span class="precio-habitacion">S/ 390 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">3 huéspedes · 1 Queen + 1 Twin</p>
+                    <p class="texto-secundario small mb-3">Espacio amplio para familias, cortinas blackout, sillón de lectura y opción Pet Friendly.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Familiar Triple (1 Queen + 1 Twin)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/suite-junior-balcon.jpg" alt="Junior Suite con Balcón en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Junior Suite con Balcón</h3>
+                      <span class="precio-habitacion">S/ 450 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · Cama King + Terraza</p>
+                    <p class="texto-secundario small mb-3">Balcón privado con vista al malecón de Miraflores, sala de estar y acceso a piscina temperada.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Junior Suite con Balcón (Cama King)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-king-presidencial.jpg" alt="Suite King Presidencial en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">King Presidencial</h3>
+                      <span class="precio-habitacion">S/ 620 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2–4 huéspedes · Cama King Size</p>
+                    <p class="texto-secundario small mb-3">Nuestra categoría superior con sala privada, atención de concierge y vista panorámica al océano.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Suite King Presidencial">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel: Estándar y Ejecutivas -->
+          <div class="tab-pane fade" id="panel-estandar" role="tabpanel" aria-labelledby="tab-estandar" tabindex="0">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-individual-estandar.jpg" alt="Habitación Individual Estándar en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Individual Estándar</h3>
+                      <span class="precio-habitacion">S/ 210 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">1–2 huéspedes · Cama Queen</p>
+                    <p class="texto-secundario small mb-3">Escritorio de trabajo, iluminación cálida, Wi-Fi de alta velocidad y desayuno buffet incluido.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Individual Estándar (Cama Queen)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-doble-ejecutiva.jpg" alt="Habitación Doble Ejecutiva en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Doble Ejecutiva</h3>
+                      <span class="precio-habitacion">S/ 290 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · 2 Camas Full</p>
+                    <p class="texto-secundario small mb-3">Ideal para viajes corporativos o estadías compartidas con amplio escritorio y zona de descanso.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Doble Ejecutiva (2 Camas Full)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel: Familiares y Suites -->
+          <div class="tab-pane fade" id="panel-suites" role="tabpanel" aria-labelledby="tab-suites" tabindex="0">
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-suite-matrimonial.jpg" alt="Suite Matrimonial en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Suite Matrimonial</h3>
+                      <span class="precio-habitacion">S/ 340 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · Cama Queen Ortopédica</p>
+                    <p class="texto-secundario small mb-3">Ambiente cálido y silencioso con cama ortopédica, minibar y desayuno buffet incluido.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Suite Matrimonial (Cama Queen Ortopédica)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-familiar-triple.jpg" alt="Habitación Familiar Triple en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Familiar Triple</h3>
+                      <span class="precio-habitacion">S/ 390 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">3 huéspedes · 1 Queen + 1 Twin</p>
+                    <p class="texto-secundario small mb-3">Espacio amplio para familias, cortinas blackout, sillón de lectura y opción Pet Friendly.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Familiar Triple (1 Queen + 1 Twin)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/suite-junior-balcon.jpg" alt="Junior Suite con Balcón en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">Junior Suite con Balcón</h3>
+                      <span class="precio-habitacion">S/ 450 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2 huéspedes · Cama King + Terraza</p>
+                    <p class="texto-secundario small mb-3">Balcón privado con vista al malecón de Miraflores, sala de estar y acceso a piscina temperada.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Junior Suite con Balcón (Cama King)">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 col-lg-4">
+                <article class="marco-imagen h-100 d-flex flex-column">
+                  <img src="imagenes/cama-king-presidencial.jpg" alt="Suite King Presidencial en Royal Lima" class="imagen-habitacion">
+                  <div class="p-3 border-top d-flex flex-column flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-1">
+                      <h3 class="h5 mb-0">King Presidencial</h3>
+                      <span class="precio-habitacion">S/ 620 / noche</span>
+                    </div>
+                    <p class="detalle-habitacion mb-2">2–4 huéspedes · Cama King Size</p>
+                    <p class="texto-secundario small mb-3">Nuestra categoría superior con sala privada, atención de concierge y vista panorámica al océano.</p>
+                    <a href="#informacion" class="btn boton-borde btn-sm mt-auto align-self-start seleccionar-habitacion" data-habitacion="Suite King Presidencial">Elegir habitación</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE 3 COLUMNAS: OFICINA, BENEFICIOS, LIMA -->
+    <section class="py-5" id="detalles">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Columna 1: Oficina -->
+          <div class="col-lg-4" id="oficina">
+            <div class="caja-contenido p-4 h-100 d-flex flex-column">
+              <h2 class="h3 mb-0">Oficina</h2>
+              <hr class="linea-dorada">
+              <p class="texto-secundario small mb-2">Sede central de atención y reservas en Miraflores, Lima.</p>
+              <p class="texto-secundario small mb-2">Atención al cliente personalizada las 24 horas del día.</p>
+              <p class="small mb-2"><strong>Dirección:</strong> Av. José Larco 1035, Miraflores.</p>
+              <p class="small mb-2"><strong>Teléfono:</strong> +51 (01) 445-8000</p>
+              <p class="small mb-3"><strong>Email:</strong> informes@royallima.pe</p>
+              <a href="#arriba" class="enlace-subir mt-auto">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                Subir
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna 2: Beneficios -->
+          <div class="col-lg-4" id="beneficios">
+            <div class="caja-contenido p-4 h-100 d-flex flex-column">
+              <h2 class="h3 mb-0">Beneficios</h2>
+              <hr class="linea-dorada">
+              <p class="texto-secundario small mb-2">Desayuno buffet incluido todos los días de tu estancia.</p>
+              <p class="texto-secundario small mb-2">Camas confortables ortopédicas de alta gama.</p>
+              <p class="texto-secundario small mb-2">WiFi gratuito de alta velocidad en todas las habitaciones.</p>
+              <p class="texto-secundario small mb-2">Piscina temperada y atención de concierge bilingüe.</p>
+              <p class="texto-secundario small mb-3">Estancia Pet Friendly para perros pequeños y gatos.</p>
+              <a href="#arriba" class="enlace-subir mt-auto">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                Subir
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna 3: Lima -->
+          <div class="col-lg-4" id="lima">
+            <div class="caja-contenido p-4 h-100 d-flex flex-column">
+              <h2 class="h3 mb-0">Lima</h2>
+              <hr class="linea-dorada">
+              <p class="texto-secundario small mb-2">Hotel ubicado en la zona turística de Miraflores frente al mar.</p>
+              <p class="texto-secundario small mb-2">A pocos pasos del centro comercial Larcomar y el Malecón.</p>
+              <p class="texto-secundario small mb-2">Cerca de los mejores restaurantes de gastronomía peruana.</p>
+              <p class="texto-secundario small mb-2">Fácil acceso a los circuitos turísticos y playas de Lima.</p>
+              <p class="texto-secundario small mb-3">Clima agradable y vistas espectaculares del Océano Pacífico.</p>
+              <a href="#arriba" class="enlace-subir mt-auto">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                Subir
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN UBICACIÓN -->
+    <section class="pb-5" id="ubicacion">
+      <div class="container">
+        <h2 class="titulo-seccion">Ubicación</h2>
+        <div class="marco-mapa">
+          <iframe
+            title="Ubicación de Royal Lima en Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.900977259163!2d-77.03223002417743!3d-12.129910643725586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81912448a6d%3A0x6b6c22df5692d475!2sMiraflores%2C%20Lima!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe"
+            height="340"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <p class="mb-0 small">&copy; 2026 Hotel Royal Lima — Pagina web boostrap Eric</p>
+        <nav class="d-flex flex-wrap justify-content-center gap-3 small" aria-label="Navegación pie de página">
+          <a href="index.html">Casa</a>
+          <a href="nosotros.html">Acerca de nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="#arriba">Volver arriba</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Bundle de Bootstrap 5.3.9 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    document.querySelectorAll(".seleccionar-habitacion").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        var campo = document.getElementById("campo-especificacion");
+        if (campo) {
+          campo.value = boton.getAttribute("data-habitacion");
+          campo.focus({ preventScroll: true });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

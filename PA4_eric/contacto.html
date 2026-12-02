@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Lima - Contacto | Pagina web boostrap Eric</title>
+
+  <!-- CSS de Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado del proyecto -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="arriba">
+
+  <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg barra-navegacion py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="logo-marca" href="index.html">
+          <span class="icono-logo" aria-hidden="true"></span>Royal Lima
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Casa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Acerca de nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="login.html" class="btn boton-borde btn-sm">Inicia sesión</a>
+            <a href="login.html" class="btn boton-borde btn-sm">Cerrar sesión</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BARRA DE DESPLAZAMIENTO RÁPIDO -->
+    <div class="container mt-4">
+      <nav class="barra-anclas d-flex flex-wrap align-items-center gap-3" aria-label="Desplazamiento rápido">
+        <span class="fw-bold small">Desplazamiento rápido:</span>
+        <a href="#formulario-contacto" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Formulario de Contacto
+        </a>
+        <a href="#canales" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Teléfonos y Canales
+        </a>
+        <a href="#mapa-contacto" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Mapa de Contacto
+        </a>
+      </nav>
+    </div>
+
+    <!-- SECCIÓN FORMULARIO DE CONTACTO Y CANALES -->
+    <section class="py-5" id="formulario-contacto">
+      <div class="container">
+        <h1 class="titulo-seccion">Contacto</h1>
+        <p class="subtitulo-seccion mb-4">¿Tienes dudas sobre reservas, tarifas o servicios? Escríbenos y te responderemos a la brevedad.</p>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <form class="caja-contenido p-4" action="#formulario-contacto" method="get">
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="c-nombre" class="form-label">Nombre y Apellido</label>
+                  <input type="text" class="form-control" id="c-nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="c-email" class="form-label">Correo Electrónico</label>
+                  <input type="email" class="form-control" id="c-email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="c-telefono" class="form-label">Teléfono o Celular</label>
+                  <input type="tel" class="form-control" id="c-telefono" name="telefono" placeholder="+51 987 654 321">
+                </div>
+
+                <div class="col-12">
+                  <label for="c-asunto" class="form-label">Asunto</label>
+                  <input type="text" class="form-control" id="c-asunto" name="asunto" placeholder="Motivo de tu consulta">
+                </div>
+
+                <div class="col-12">
+                  <label for="c-mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="c-mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu consulta o solicitud especial..."></textarea>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn boton-principal w-100">Enviar Mensaje</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="col-lg-6" id="canales">
+            <div class="caja-contenido p-4 h-100">
+              <h2 class="h3 mb-0">Canales de Atención</h2>
+              <hr class="linea-dorada">
+              <dl class="row mb-0 small">
+                <dt class="col-sm-4 mb-2">Dirección</dt>
+                <dd class="col-sm-8 texto-secundario mb-2">Av. José Larco 1035, Miraflores, Lima - Perú</dd>
+
+                <dt class="col-sm-4 mb-2">Central Telefónica</dt>
+                <dd class="col-sm-8 texto-secundario mb-2">+51 (01) 445-8000</dd>
+
+                <dt class="col-sm-4 mb-2">WhatsApp Atención</dt>
+                <dd class="col-sm-8 texto-secundario mb-2">+51 987 654 321</dd>
+
+                <dt class="col-sm-4 mb-2">Email General</dt>
+                <dd class="col-sm-8 texto-secundario mb-2">contacto@royallima.pe</dd>
+
+                <dt class="col-sm-4 mb-2">Email Reservas</dt>
+                <dd class="col-sm-8 texto-secundario mb-2">reservas@royallima.pe</dd>
+
+                <dt class="col-sm-4 mb-0">Horario de Recepción</dt>
+                <dd class="col-sm-8 texto-secundario mb-0">Lunes a Domingo, 24 horas</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN MAPA -->
+    <section class="pb-5" id="mapa-contacto">
+      <div class="container">
+        <h2 class="titulo-seccion">Nuestra Ubicación en Lima</h2>
+        <div class="marco-mapa">
+          <iframe
+            title="Ubicación de Royal Lima"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.900977259163!2d-77.03223002417743!3d-12.129910643725586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81912448a6d%3A0x6b6c22df5692d475!2sMiraflores%2C%20Lima!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe"
+            height="320"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <p class="mb-0 small">&copy; 2026 Hotel Royal Lima — Pagina web boostrap Eric</p>
+        <nav class="d-flex flex-wrap justify-content-center gap-3 small" aria-label="Navegación pie de página">
+          <a href="index.html">Casa</a>
+          <a href="nosotros.html">Acerca de nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="#arriba">Volver arriba</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Bundle de Bootstrap 5.3.9 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

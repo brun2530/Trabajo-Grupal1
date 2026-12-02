@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royale Hotel - Hospitalidad de Alto Nivel</title>
+    
+    <!-- 1. Conexión CSS oficial de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- 2. Iconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 3. Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- 4. Hoja de estilos personalizada externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="80">
+
+    <!-- COMPONENTE BOOTSTRAP: Navbar Responsiva y Fija -->
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark bg-dark-luxury sticky-top py-3 shadow">
+        <div class="container">
+            <a class="navbar-brand brand-font fs-4 fw-bold text-gold" href="#inicio">ROYALE HOTEL</a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#alojamiento">ALOJAMIENTO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">SERVICIOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">PREGUNTAS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">CONTACTO</a></li>
+                </ul>
+                <a href="#booking" class="btn btn-gold px-4 py-2 rounded-0">RESERVAR HABITACIÓN</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- COMPONENTE BOOTSTRAP: Carousel de fondo + Formulario de Reserva -->
+        <section id="inicio" class="position-relative hero-wrapper d-flex align-items-center text-white">
+            <!-- Carrusel de imágenes -->
+            <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+                <div class="carousel-inner h-100">
+                    <div class="carousel-item active h-100">
+                        <div class="hero-slide" style="background-image: url('img/banner\ 1.avif');"></div>
+                    </div>
+                    <div class="carousel-item h-100">
+                        <div class="hero-slide" style="background-image: url('img/banner\ 2.avif');"></div>
+                    </div>
+                    <div class="carousel-item h-100">
+                        <div class="hero-slide" style="background-image: url('img/banner\ 3.avif');"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenido superpuesto -->
+            <div class="container text-center position-relative z-2 py-5">
+                <div class="monogram-box brand-font fw-bold mb-4">RH</div>
+                <h1 class="display-4 fw-bold">HOSPITALIDAD DE ALTO NIVEL</h1>
+                <div class="divider-gold"></div>
+                <p class="lead mx-auto mb-5 text-light opacity-75 hero-subtitle">
+                    Experiencia hotelera de lujo en el corazón de Miraflores, con atención personalizada las 24 horas, gastronomía de autor y suites diseñadas para el descanso y los negocios.
+                </p>
+
+                <!-- Formulario de Reserva -->
+                <div class="card bg-dark-luxury border border-secondary text-start p-4 shadow-lg mx-auto booking-card">
+                    <form id="booking" class="row g-3 align-items-end">
+                        <div class="col-md-3">
+                            <label for="llegada" class="form-label text-gold small fw-bold">LLEGADA</label>
+                            <input type="date" id="llegada" class="form-control rounded-0" value="2026-12-05" required>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="salida" class="form-label text-gold small fw-bold">SALIDA</label>
+                            <input type="date" id="salida" class="form-control rounded-0" value="2026-12-08" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="habitacion" class="form-label text-gold small fw-bold">HABITACIÓN</label>
+                            <select id="habitacion" class="form-select rounded-0">
+                                <option value="Suite Presidencial Imperial ($450/noche)">Suite Presidencial Imperial ($450/noche)</option>
+                                <option value="Suite Ejecutiva Royal ($320/noche)">Suite Ejecutiva Royal ($320/noche)</option>
+                                <option value="Junior Suite Deluxe ($210/noche)">Junior Suite Deluxe ($210/noche)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2 d-grid">
+                            <button type="button" class="btn btn-gold py-2 rounded-0" data-bs-toggle="modal" data-bs-target="#reservaModal" onclick="actualizarModal()">
+                                CONSULTAR
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NOSOTROS -->
+        <section id="nosotros" class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">SOBRE ROYALE HOTEL</h2>
+                    <div class="divider-gold"></div>
+                    <p class="text-muted mx-auto section-intro">
+                        Ubicados en Av. San Martín 450, Miraflores, combinamos elegancia clásica, comodidad contemporánea y un servicio cercano para viajeros corporativos, parejas y turistas internacionales.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 text-center bg-light">
+                            <div class="card-body">
+                                <i class="fa-regular fa-clock fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">Check-in / Check-out</h3>
+                                <p class="card-text text-muted mb-0">
+                                    Ingreso desde las <strong>15:00</strong> y salida hasta las <strong>12:00</strong>, con opción de late check-out según disponibilidad.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 text-center bg-light">
+                            <div class="card-body">
+                                <i class="fa-solid fa-concierge-bell fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">Beneficios Incluidos</h3>
+                                <p class="card-text text-muted mb-0">
+                                    Desayuno buffet gourmet, Wi-Fi fibra óptica de alta velocidad, acceso al gimnasio y asistencia de concierge las 24 horas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-4 text-center bg-light">
+                            <div class="card-body">
+                                <i class="fa-solid fa-location-dot fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">Ubicación Estratégica</h3>
+                                <p class="card-text text-muted mb-0">
+                                    A minutos de parques, centros comerciales, restaurantes y vías principales de conexión en Lima.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ALOJAMIENTO (CARDS + BADGES) -->
+        <section id="alojamiento" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">NUESTRAS SUITES Y TARIFAS</h2>
+                    <div class="divider-gold"></div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Suite 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 border-0 shadow-sm rounded-0">
+                            <img src="img/suit 1.jpg" class="card-img-top suite-img rounded-0" alt="Suite Presidencial Imperial">
+                            <div class="card-body d-flex flex-column p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h3 class="h5 fw-bold mb-0">SUITE PRESIDENCIAL</h3>
+                                    <span class="badge bg-dark-luxury text-gold fs-6 px-3 py-2">$450 / noche</span>
+                                </div>
+                                <p class="card-text text-muted small">
+                                    Amplia suite de 85 m² con sala independiente, comedor privado, cama King Size, jacuzzi y vista panorámica.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-4">
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Capacidad: hasta 3 huéspedes</li>
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Incluye desayuno buffet y traslado VIP</li>
+                                    <li><i class="fa-solid fa-check text-gold me-2"></i>Minibar de cortesía y caja fuerte</li>
+                                </ul>
+                                <a href="#booking" class="btn btn-gold w-100 mt-auto rounded-0" onclick="seleccionarSuite('Suite Presidencial Imperial ($450/noche)')">SELECCIONAR SUITE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Suite 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 border-0 shadow-sm rounded-0">
+                            <img src="img/suit 2.jpg" class="card-img-top suite-img rounded-0" alt="Suite Ejecutiva Royal">
+                            <div class="card-body d-flex flex-column p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h3 class="h5 fw-bold mb-0">SUITE EJECUTIVA</h3>
+                                    <span class="badge bg-dark-luxury text-gold fs-6 px-3 py-2">$320 / noche</span>
+                                </div>
+                                <p class="card-text text-muted small">
+                                    Espacio de 52 m² pensado para viajes de negocios y estancias prolongadas, con escritorio ergonómico y zona de estar.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-4">
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Capacidad: hasta 2 huéspedes</li>
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Incluye desayuno buffet y business lounge</li>
+                                    <li><i class="fa-solid fa-check text-gold me-2"></i>Aire acondicionado y Smart TV 55"</li>
+                                </ul>
+                                <a href="#booking" class="btn btn-gold w-100 mt-auto rounded-0" onclick="seleccionarSuite('Suite Ejecutiva Royal ($320/noche)')">SELECCIONAR SUITE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Suite 3 -->
+                    <div class="col-lg-4 col-md-6 mx-auto">
+                        <div class="card h-100 border-0 shadow-sm rounded-0">
+                            <img src="img/suit 3.webp" class="card-img-top suite-img rounded-0" alt="Junior Suite Deluxe">
+                            <div class="card-body d-flex flex-column p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h3 class="h5 fw-bold mb-0">JUNIOR SUITE</h3>
+                                    <span class="badge bg-dark-luxury text-gold fs-6 px-3 py-2">$210 / noche</span>
+                                </div>
+                                <p class="card-text text-muted small">
+                                    Habitación moderna de 38 m² con acabados cálidos, cama Queen Size, baño con ducha lluvia y balcón iluminado.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-4">
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Capacidad: hasta 2 huéspedes</li>
+                                    <li class="mb-1"><i class="fa-solid fa-check text-gold me-2"></i>Incluye desayuno buffet y Wi-Fi alta velocidad</li>
+                                    <li><i class="fa-solid fa-check text-gold me-2"></i>Servicio a la habitación disponible</li>
+                                </ul>
+                                <a href="#booking" class="btn btn-gold w-100 mt-auto rounded-0" onclick="seleccionarSuite('Junior Suite Deluxe ($210/noche)')">SELECCIONAR SUITE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="#contacto" class="btn btn-outline-gold px-4 py-2 rounded-0">COTIZAR ESTADÍA PERSONALIZADA</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+        <section id="servicios" class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">SERVICIOS DE PRIMER NIVEL</h2>
+                    <div class="divider-gold"></div>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border shadow-sm p-4 text-center rounded-0">
+                            <div class="card-body d-flex flex-column">
+                                <i class="fa-solid fa-utensils fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">GASTRONOMÍA</h3>
+                                <p class="text-muted small">Restaurante de cocina peruana e internacional. Desayuno buffet incluido; almuerzos y cenas a la carta desde $18.</p>
+                                <span class="badge bg-light text-dark border mt-auto align-self-center">06:30 – 23:00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border shadow-sm p-4 text-center rounded-0">
+                            <div class="card-body d-flex flex-column">
+                                <i class="fa-solid fa-spa fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">BIENESTAR</h3>
+                                <p class="text-muted small">Masajes relajantes, aromaterapia, sauna y acceso a gimnasio equipado. Sesiones de spa desde $55.</p>
+                                <span class="badge bg-light text-dark border mt-auto align-self-center">08:00 – 21:00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border shadow-sm p-4 text-center rounded-0">
+                            <div class="card-body d-flex flex-column">
+                                <i class="fa-solid fa-champagne-glasses fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">EVENTOS</h3>
+                                <p class="text-muted small">Salones corporativos, conferencias y recepciones sociales con soporte audiovisual y catering desde $650.</p>
+                                <span class="badge bg-light text-dark border mt-auto align-self-center">Previa coordinación</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border shadow-sm p-4 text-center rounded-0">
+                            <div class="card-body d-flex flex-column">
+                                <i class="fa-solid fa-car-side fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold">TRASLADOS</h3>
+                                <p class="text-muted small">Servicio privado hacia y desde el aeropuerto con conductor asignado y monitoreo de vuelo. Tarifa desde $35.</p>
+                                <span class="badge bg-light text-dark border mt-auto align-self-center">Disponible 24/7</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 bg-dark-luxury text-white shadow-sm p-4 text-center rounded-0">
+                            <div class="card-body d-flex flex-column">
+                                <i class="fa-solid fa-headset fa-2x text-gold mb-3"></i>
+                                <h3 class="h5 fw-bold text-gold">ATENCIÓN DIRECTA</h3>
+                                <p class="text-light opacity-75 small">Recepción y asistencia personalizada para reservas, recomendaciones locales y requerimientos especiales.</p>
+                                <span class="badge bg-warning text-dark mt-auto align-self-center">24 Horas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENTE BOOTSTRAP: Accordion de Preguntas Frecuentes -->
+        <section id="faq" class="py-5 bg-light border-top">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">PREGUNTAS FRECUENTES</h2>
+                    <div class="divider-gold"></div>
+                </div>
+
+                <div class="accordion shadow-sm mx-auto faq-container" id="faqAccordion">
+                    <div class="accordion-item rounded-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                                ¿Cuál es la política de cancelación de reservas?
+                            </button>
+                        </h2>
+                        <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Puedes modificar o cancelar tu reserva sin costo alguno hasta <strong>48 horas antes</strong> de la fecha de check-in programada.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item rounded-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                                ¿El hotel cuenta con estacionamiento privado?
+                            </button>
+                        </h2>
+                        <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Sí, disponemos de estacionamiento subterráneo vigilado las 24 horas con servicio de valet parking gratuito para todos nuestros huéspedes.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item rounded-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                                ¿Se aceptan mascotas en las habitaciones?
+                            </button>
+                        </h2>
+                        <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Somos un hotel <em>Pet-Friendly</em> para perros pequeños (hasta 10 kg) en nuestras categorías Junior Suite y Suite Ejecutiva, previa coordinación al momento de reservar.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="py-5 bg-white border-top">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">CONTACTO Y UBICACIÓN</h2>
+                    <div class="divider-gold"></div>
+                </div>
+
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <div class="card border shadow-sm p-4 rounded-0 bg-light">
+                            <h3 class="h5 fw-bold mb-4">Información de Contacto</h3>
+                            <p class="mb-3"><i class="fa-solid fa-map-pin text-gold me-2"></i><strong>Dirección:</strong> Av. San Martín 450, Miraflores, Lima</p>
+                            <p class="mb-3"><i class="fa-solid fa-phone text-gold me-2"></i><strong>Teléfono / WhatsApp:</strong> +51 (01) 555-0194</p>
+                            <p class="mb-3"><i class="fa-solid fa-envelope text-gold me-2"></i><strong>Correo:</strong> reservas@royalehotel.pe</p>
+                            <p class="mb-0"><i class="fa-solid fa-clock text-gold me-2"></i><strong>Horario de recepción:</strong> Todos los días, 24 horas</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <form class="card border shadow-sm p-4 rounded-0" onsubmit="event.preventDefault(); alert('¡Gracias por contactarnos! Un asesor de Royale Hotel te responderá pronto.'); this.reset();">
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Nombre Completo</label>
+                                <input type="text" class="form-control rounded-0" placeholder="Tu nombre completo" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Correo Electrónico</label>
+                                <input type="email" class="form-control rounded-0" placeholder="Tu correo electrónico" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Consulta o Solicitud</label>
+                                <textarea class="form-control rounded-0" rows="4" placeholder="Escribe tu consulta o solicitud especial..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gold py-2 rounded-0">ENVIAR CONSULTA</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark-luxury text-white py-4 border-top border-secondary">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-3">
+            <div>
+                <h2 class="h5 brand-font text-gold mb-1">ROYALE HOTEL</h2>
+                <p class="small text-secondary mb-0">2026 Royale Hotel & Suites. Av. San Martín 450, Miraflores. Todos los derechos reservados.</p>
+            </div>
+            <div class="d-flex gap-3 small">
+                <a href="#nosotros" class="text-white text-decoration-none">NOSOTROS</a>
+                <span class="text-secondary">|</span>
+                <a href="#alojamiento" class="text-white text-decoration-none">SUITES</a>
+                <span class="text-secondary">|</span>
+                <a href="#contacto" class="text-white text-decoration-none">CONTACTO</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- COMPONENTE BOOTSTRAP: Modal de Confirmación de Consulta -->
+    <div class="modal fade" id="reservaModal" tabindex="-1" aria-labelledby="reservaModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0">
+                <div class="modal-header bg-dark-luxury text-white rounded-0">
+                    <h5 class="modal-title brand-font text-gold" id="reservaModalLabel">Disponibilidad Confirmada</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="mb-2">Contamos con disponibilidad para tu selección:</p>
+                    <div class="alert alert-light border">
+                        <p class="mb-1"><strong>Habitación:</strong> <span id="modalHabitacion"></span></p>
+                        <p class="mb-1"><strong>Fecha de llegada:</strong> <span id="modalLlegada"></span></p>
+                        <p class="mb-0"><strong>Fecha de salida:</strong> <span id="modalSalida"></span></p>
+                    </div>
+                    <p class="small text-muted mb-0">Incluye desayuno buffet gourmet y acceso libre a nuestras instalaciones.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary rounded-0" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="#contacto" class="btn btn-gold rounded-0" data-bs-dismiss="modal">Completar Reserva</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Conexión JS oficial de Bootstrap 5.3 (Bundle con Popper incluido) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Lógica básica de interacción -->
+    <script>
+        function seleccionarSuite(nombreSuite) {
+            document.getElementById('habitacion').value = nombreSuite;
+        }
+        function actualizarModal() {
+            document.getElementById('modalHabitacion').textContent = document.getElementById('habitacion').value;
+            document.getElementById('modalLlegada').textContent = document.getElementById('llegada').value;
+            document.getElementById('modalSalida').textContent = document.getElementById('salida').value;
+        }
+    </script>
+</body>
+</html>

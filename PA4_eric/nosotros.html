@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Lima - Acerca de Nosotros | Pagina web boostrap Eric</title>
+
+  <!-- CSS de Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado del proyecto -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="arriba">
+
+  <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg barra-navegacion py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="logo-marca" href="index.html">
+          <span class="icono-logo" aria-hidden="true"></span>Royal Lima
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Casa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="nosotros.html">Acerca de nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="login.html" class="btn boton-borde btn-sm">Inicia sesión</a>
+            <a href="login.html" class="btn boton-borde btn-sm">Cerrar sesión</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BARRA DE DESPLAZAMIENTO RÁPIDO -->
+    <div class="container mt-4">
+      <nav class="barra-anclas d-flex flex-wrap align-items-center gap-3" aria-label="Desplazamiento rápido">
+        <span class="fw-bold small">Desplazamiento rápido:</span>
+        <a href="#historia" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Nuestra Historia
+        </a>
+        <a href="#instalaciones" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Instalaciones
+        </a>
+        <a href="#mision" class="enlace-ancla">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Misión y Visión
+        </a>
+      </nav>
+    </div>
+
+    <!-- SECCIÓN HISTORIA -->
+    <section class="py-5" id="historia">
+      <div class="container">
+        <h1 class="titulo-seccion">Acerca de Nosotros</h1>
+
+        <div class="caja-contenido p-4 p-md-5">
+          <p class="mb-3">
+            El <strong>Hotel Royal Lima</strong> es un establecimiento de hospedaje turístico situado en el emblemático distrito de Miraflores, Lima, Perú. Desde nuestra fundación, nos hemos dedicado a ofrecer un servicio de hospitalidad cálido y exclusivo, destacándonos por la comodidad de nuestras camas de hotel y la privilegiada vista hacia el Océano Pacífico.
+          </p>
+          <p class="mb-0">
+            Nuestro equipo de colaboradores trabaja las 24 horas del día para garantizar una estancia placentera a turistas nacionales, internacionales y viajeros de negocios que visitan la capital peruana.
+          </p>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN INSTALACIONES -->
+    <section class="py-5 bg-white border-top border-bottom" id="instalaciones">
+      <div class="container">
+        <h2 class="titulo-seccion">Nuestras Instalaciones</h2>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <figure class="marco-imagen mb-0 h-100">
+              <img src="imagenes/hotel-fachada-lima.jpg" alt="Fachada exterior de Royal Lima" class="imagen-instalacion">
+              <figcaption class="p-3 border-top">
+                <p class="mb-0 small"><strong>Fachada y Entrada Principal:</strong> Ubicada en la Av. José Larco, Miraflores.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-6">
+            <figure class="marco-imagen mb-0 h-100">
+              <img src="imagenes/hotel-piscina.jpg" alt="Piscina de Royal Lima" class="imagen-instalacion">
+              <figcaption class="p-3 border-top">
+                <p class="mb-0 small"><strong>Área de Piscina y Relax:</strong> Piscina temperada con vista panorámica.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN MISIÓN Y VISIÓN -->
+    <section class="py-5" id="mision">
+      <div class="container">
+        <h2 class="titulo-seccion">Misión y Visión</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="caja-contenido p-4 h-100">
+              <h3 class="h3 mb-0">Misión</h3>
+              <hr class="linea-dorada">
+              <p class="texto-secundario small mb-0">
+                Brindar a nuestros huéspedes una experiencia única de descanso en camas de alta calidad, combinando atención personalizada y gastronomía típica limeña.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="caja-contenido p-4 h-100">
+              <h3 class="h3 mb-0">Visión</h3>
+              <hr class="linea-dorada">
+              <p class="texto-secundario small mb-0">
+                Ser reconocidos como el hotel referente de confort y hospitalidad en la Costa Verde de Lima, promoviendo el turismo responsable y sostenible.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="caja-contenido p-4 h-100">
+              <h3 class="h3 mb-0">Valores</h3>
+              <hr class="linea-dorada">
+              <ul class="texto-secundario small ps-3 mb-0">
+                <li class="mb-2">Compromiso y puntualidad.</li>
+                <li class="mb-2">Calidez en la atención.</li>
+                <li>Higiene y descanso garantizado.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-end mt-3">
+          <a href="#arriba" class="enlace-subir">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            Volver al inicio
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <p class="mb-0 small">&copy; 2026 Hotel Royal Lima — Pagina web boostrap Eric</p>
+        <nav class="d-flex flex-wrap justify-content-center gap-3 small" aria-label="Navegación pie de página">
+          <a href="index.html">Casa</a>
+          <a href="nosotros.html">Acerca de nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="#arriba">Volver arriba</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Bundle de Bootstrap 5.3.9 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

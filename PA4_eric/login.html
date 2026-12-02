@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Lima - Iniciar Sesión | Pagina web boostrap Eric</title>
+
+  <!-- CSS de Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado del proyecto -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="arriba" class="d-flex flex-column min-vh-100">
+
+  <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg barra-navegacion py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="logo-marca" href="index.html">
+          <span class="icono-logo" aria-hidden="true"></span>Royal Lima
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Casa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Acerca de nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="login.html" class="btn boton-borde btn-sm active" aria-current="page">Inicia sesión</a>
+            <a href="index.html" class="btn boton-borde btn-sm">Cerrar sesión</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1 d-flex align-items-center py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-5">
+          <div class="text-center mb-4">
+            <h1 class="titulo-seccion">Inicia Sesión en Royal Lima</h1>
+            <p class="subtitulo-seccion mb-0">Ingresa con tu usuario y contraseña para gestionar tus reservas:</p>
+          </div>
+
+          <div class="caja-contenido p-4 p-md-5">
+            <form action="index.html" method="get">
+              <div class="mb-3">
+                <label for="l-usuario" class="form-label">Usuario o Correo Electrónico</label>
+                <input type="text" class="form-control" id="l-usuario" name="usuario" placeholder="Ej. Eric" required>
+              </div>
+
+              <div class="mb-4">
+                <label for="l-clave" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="l-clave" name="clave" placeholder="••••••••" required>
+              </div>
+
+              <button type="submit" class="btn boton-principal w-100">Ingresar a mi cuenta</button>
+            </form>
+
+            <p class="text-center small mt-4 mb-0">
+              <a href="index.html" class="enlace-subir">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                Volver a la página principal (Casa)
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <p class="mb-0 small">&copy; 2026 Hotel Royal Lima — Pagina web boostrap Eric</p>
+        <nav class="d-flex flex-wrap justify-content-center gap-3 small" aria-label="Navegación pie de página">
+          <a href="index.html">Casa</a>
+          <a href="nosotros.html">Acerca de nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Bundle de Bootstrap 5.3.9 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

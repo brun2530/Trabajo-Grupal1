@@ -1,0 +1,346 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: justify;
+}
+
+#logo{
+    display: flex;
+}
+
+main{
+    background-color: rgb(146, 154, 171);
+}
+
+#logo h3{
+    color: rgb(255, 255, 255);
+}
+
+#logo img{
+    width: 50px;
+    border-radius: 50px;
+}
+
+.royale{
+    margin: 10px;
+}
+
+main{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+header{
+    width: 100%;
+    background-color: rgb(57, 62, 70);
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#caja{
+    display: flex;
+    
+}
+
+.redes{
+    width: 30px;
+    height: 40px;
+    margin: 10px;
+}
+
+.redes img{
+    width: 40px;
+    border-radius: 10px;
+}
+
+h3{
+    color: white;
+}
+
+#menu1{
+    padding: 10px;
+    font-family: display;
+}
+
+#menu1 a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 50px;
+    font-size: larger;
+}
+
+#menu1 :hover{
+    color: rgb(146, 154, 171);
+    transition: 0.5s;
+}
+
+#iniciar{
+    background-color: rgb(146, 154, 171);
+    padding: 20px;
+    line-height: 0;
+    border-radius: 20px;
+}
+
+
+#iniciar :hover{
+    color: rgb(238, 238, 238);
+    transition: 0.5s;
+}
+
+#iniciar a{
+    text-decoration: none;
+    color: rgb(57, 62, 70);
+}
+
+#imagen{
+
+height: 400px;
+line-height: 400px;
+background-color: rgb(0, 0, 0);
+    
+}
+
+article{
+    width: 100%;
+    height: auto;
+    background-color: rgb(146, 154, 171);
+    position: relative;
+
+}
+#menu2{
+    width: 65%;
+    background-color: rgb(146, 154, 171);
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    top: 250px;
+    left: 330px;
+    position: absolute;
+    border-radius: 15px;
+    font-size: x-large;
+    font-family: display;
+}
+
+#menu2 a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+#menu2 :hover{
+    color: rgb(238, 238, 238);
+    transition: 0.5s;
+    
+}
+
+#eleccion{
+    width: 80%;
+    background-color: rgb(57, 62, 70);
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    top: 310px;
+    left: 200px;
+    position: absolute;
+    border-radius: 15px;
+}
+
+.eleccion1{
+    width: 250px;
+    height: 80px;
+    font-size: xx-large
+}
+
+#buscar{
+    width: 120px;
+    color: black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.objetivo{
+    border: 5px solid;
+    width: 500px;
+    height: 250px;
+    margin: 50px;
+    background-color: rgb(238, 238, 238);
+}
+
+.objetivo:hover{
+    transition: 1s;
+    transform: scale(1.1);
+}
+
+.objetivo h2{
+    text-align: center;
+}
+
+#objetivo1{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 100px 0 0 340px;  
+    font-family: brico;
+    font-size: x-large;
+}
+
+#recomendacion{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px 0 0 0;
+}
+
+
+
+.recomendaciones p:hover{
+    color: white;
+    transition: 0.5s;
+}
+
+.recomendaciones{
+    background-color: rgb(57, 62, 70);
+    width: 230px;
+    height: 400px;
+    border-radius: 5px;
+    margin: auto;
+    color: rgb(146, 154, 171);
+    font-family: display;
+}
+
+.sugerencia{
+    width: 210px;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.sugerencia img{
+    width: 210px;
+    height: 200px;
+}
+
+#reco{
+    padding: 0 0 0 80px;
+    font-family: serif;
+}
+
+
+
+#contenido{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#hoteles h1{
+    font-family: brico;
+    padding: 0 0 50px 860px;
+    margin: auto;
+    font-weight: bold;
+}
+
+.hotel{
+    width: 50%;
+    background-color: rgb(57, 62, 70);
+    height: 250px;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    color: rgb(247, 247, 247);
+}
+
+.hotel input:hover{
+    background-color: rgb(146, 154, 171);
+}
+
+.fthotel{
+    margin: 25px 0 0 20px;
+}
+
+.fthotel img{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.seleccion{
+    text-align: left;
+    width: 400px;
+    margin: 30px 0 0 40px;
+    font-family: serif;
+}
+
+.informacion{
+    width: 150px;
+    height: 50px;
+    margin: 150px 0 0 50px;
+    text-align: center;
+    border-radius: 20px;
+    font-size: x-large;
+}
+
+
+
+footer{
+    width: 100%;
+}
+
+#nosotros{
+    background-color: rgb(57, 62, 70);
+    width: 99%;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    border-radius: 20px 20px 0 0;
+}
+
+.valores{
+    height: 150px;
+    margin: 50px;
+    gap: 20px;
+    width: 100%;
+    color: rgb(247, 247, 247);
+    font-family: brico;
+}
+
+.valores h3{
+    color: rgb(146, 154, 171);
+}
+
+#copy{
+    margin: auto;
+    text-align: center;
+    padding: 0 0 15px 800px;
+    color: rgb(146, 154, 171);
+    width: 99%;
+    background-color: rgb(57, 62, 70);
+}
+
+#hoteles{
+    margin-bottom: 150px;
+    margin-top: 150px;
+}
+
+@font-face {
+    font-family: brico;
+    src: url(Fonts/Bricolage.ttf);
+}
+
+@font-face {
+    font-family: display;
+    src: url(Fonts/DMSerifDisplay.ttf);
+}
+
+@font-face {
+    font-family: serif;
+    src: url(Fonts/PTSerif-Regular.ttf);
+}

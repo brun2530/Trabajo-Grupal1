@@ -1,0 +1,357 @@
+/* ==========================================================================
+   Royal Lima — Hoja de estilos personalizada (Bootstrap 5.3.9)
+   Proyecto: Pagina web boostrap Eric
+   Nota: Todas las clases propias están en español para facilitar su lectura.
+   ========================================================================== */
+
+/* 1. PALETA DE COLORES GLOBAL */
+:root {
+  --color-fondo: #f6f4ef;          /* Fondo crema suave de la página */
+  --color-blanco: #ffffff;         /* Fondo blanco de tarjetas y formularios */
+  --color-azul-oscuro: #1b2533;    /* Azul marino principal (textos y botones) */
+  --color-azul-hover: #29384d;     /* Azul al pasar el mouse por los botones */
+  --color-texto-suave: #4b5563;    /* Gris oscuro para textos secundarios */
+  --color-dorado: #c9a227;         /* Dorado decorativo para líneas y bordes */
+  --color-dorado-oscuro: #7a580c;  /* Dorado oscuro legible para textos y precios */
+  --color-borde: #dcd7cc;          /* Borde suave de cajas y formularios */
+}
+
+/* 2. ESTILOS GENERALES DE LA PÁGINA */
+html {
+  scroll-behavior: smooth; /* Desplazamiento suave al hacer clic en los enlaces internos */
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-azul-oscuro);
+  font-family: var(--bs-body-font-family); /* Usa la tipografía oficial de Bootstrap */
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Color cuando el usuario selecciona o subraya texto con el mouse */
+::selection {
+  background-color: var(--color-azul-oscuro);
+  color: #ffffff;
+}
+
+/* Recuadro de enfoque visible cuando se navega con la tecla Tab (accesibilidad) */
+:focus-visible {
+  outline: 2px solid var(--color-dorado-oscuro);
+  outline-offset: 3px;
+}
+
+/* Personalización de la barra lateral de desplazamiento (scroll) en Chrome/Edge */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-fondo);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bfb8a8;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-azul-oscuro);
+}
+
+/* Títulos y párrafos */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--bs-body-font-family);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  color: var(--color-azul-oscuro);
+}
+
+p {
+  max-width: 70ch;
+}
+
+/* 3. ENCABEZADO Y BARRA DE NAVEGACIÓN */
+.barra-navegacion {
+  background-color: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.logo-marca {
+  font-family: var(--bs-body-font-family);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-azul-oscuro);
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+/* Pequeño cuadro dorado decorativo al lado del nombre "Royal Lima" */
+.icono-logo {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-dorado);
+  border-radius: 2px;
+  margin-right: 0.45rem;
+  vertical-align: middle;
+}
+
+/* Enlaces del menú dentro de la barra de navegación (.nav-link viene de Bootstrap) */
+.barra-navegacion .nav-link {
+  color: var(--color-azul-oscuro);
+  font-weight: 600;
+  font-size: 0.94rem;
+  padding: 0.5rem 0.85rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.barra-navegacion .nav-link:hover,
+.barra-navegacion .nav-link:focus-visible,
+.barra-navegacion .nav-link.active {
+  color: var(--color-dorado-oscuro);
+  border-bottom-color: var(--color-dorado);
+}
+
+/* 4. BOTONES PERSONALIZADOS */
+.boton-principal {
+  background-color: var(--color-azul-oscuro);
+  border-color: var(--color-azul-oscuro);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.boton-principal:hover,
+.boton-principal:focus-visible {
+  background-color: var(--color-azul-hover);
+  border-color: var(--color-azul-hover);
+  color: #ffffff;
+}
+
+.boton-borde {
+  border: 1px solid var(--color-azul-oscuro);
+  color: var(--color-azul-oscuro);
+  background-color: transparent;
+  font-weight: 600;
+  padding: 0.45rem 0.95rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.boton-borde:hover,
+.boton-borde:focus-visible,
+.boton-borde.active {
+  background-color: var(--color-azul-oscuro);
+  color: #ffffff;
+}
+
+/* 5. BARRA DE DESPLAZAMIENTO RÁPIDO CON ANCLAS */
+.barra-anclas {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  padding: 0.7rem 1.15rem;
+}
+
+.enlace-ancla {
+  color: var(--color-azul-oscuro);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: color 0.2s ease;
+}
+
+.enlace-ancla:hover,
+.enlace-ancla:focus-visible {
+  color: var(--color-dorado-oscuro);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 6. TÍTULOS DE SECCIÓN Y SUBTÍTULOS */
+.titulo-seccion {
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--color-dorado);
+  display: inline-block;
+  margin-bottom: 1.25rem;
+}
+
+.subtitulo-seccion {
+  color: var(--color-texto-suave);
+  font-size: 1rem;
+}
+
+/* 7. CAJAS DE CONTENIDO, MARCOS DE IMAGEN Y HABITACIONES */
+.caja-contenido {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 24px rgba(27, 37, 51, 0.05);
+}
+
+.marco-imagen {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(27, 37, 51, 0.06);
+}
+
+.marco-imagen img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.imagen-instalacion {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.imagen-habitacion {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.precio-habitacion {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--color-dorado-oscuro);
+  white-space: nowrap;
+}
+
+.detalle-habitacion {
+  font-size: 0.82rem;
+  color: var(--color-texto-suave);
+  font-weight: 600;
+}
+
+/* Botones de filtro por categoría de habitación */
+.filtros-habitacion .nav-link {
+  color: var(--color-azul-oscuro);
+  background-color: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.45rem 1rem;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filtros-habitacion .nav-link:hover {
+  border-color: var(--color-azul-oscuro);
+}
+
+.filtros-habitacion .nav-link.active {
+  background-color: var(--color-azul-oscuro);
+  border-color: var(--color-azul-oscuro);
+  color: #ffffff;
+}
+
+.linea-dorada {
+  width: 48px;
+  height: 2px;
+  background-color: var(--color-dorado);
+  border: 0;
+  opacity: 1;
+  margin: 0.5rem 0 1rem;
+}
+
+.texto-secundario {
+  color: var(--color-texto-suave);
+}
+
+/* 8. CAMPOS DE FORMULARIO (clases base de Bootstrap adaptadas a nuestros colores) */
+.form-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--color-azul-oscuro);
+}
+
+.form-control,
+.form-select {
+  border-color: var(--color-borde);
+  background-color: var(--color-fondo);
+  color: var(--color-azul-oscuro);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-dorado-oscuro);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 0.2rem rgba(122, 88, 12, 0.16);
+}
+
+/* 9. MAPA EMBEBIDO DE GOOGLE MAPS */
+.marco-mapa {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.marco-mapa iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+/* 10. ENLACE PARA VOLVER ARRIBA */
+.enlace-subir {
+  color: var(--color-azul-oscuro);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.enlace-subir:hover {
+  color: var(--color-dorado-oscuro);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 11. PIE DE PÁGINA */
+.pie-pagina {
+  background-color: var(--color-azul-oscuro);
+  color: #f3efe6;
+  border-top: 3px solid var(--color-dorado);
+}
+
+.pie-pagina a {
+  color: #f3efe6;
+  text-decoration: none;
+  opacity: 0.88;
+}
+
+.pie-pagina a:hover {
+  opacity: 1;
+  color: var(--color-dorado);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 12. AJUSTE RESPONSIVO PARA CELULARES */
+@media (max-width: 767.98px) {
+  .marco-imagen img {
+    height: 250px;
+  }
+}

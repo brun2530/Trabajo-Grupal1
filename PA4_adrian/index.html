@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Royal | Miraflores, Lima</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animaciones.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="buscar">
+            <span>⌂</span>
+            <input type="text" placeholder="Buscar">
+        </div>
+
+        <a href="#inicio" class="marca"><h1>Hotel Royal</h1></a>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#habitaciones">Habitaciones</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#reservas">Reservas</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://TU-OTRA-PAGINA.com" target="_blank" rel="noopener">Mi otra página</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="banner" id="inicio">
+
+            <div id="carruselBanner" class="carousel slide carousel-fade fondo" data-bs-ride="carousel" data-bs-interval="4000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carruselBanner" data-bs-slide-to="0" class="active" aria-label="Imagen 1"></button>
+                    <button type="button" data-bs-target="#carruselBanner" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                    <button type="button" data-bs-target="#carruselBanner" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                    <button type="button" data-bs-target="#carruselBanner" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imagenes/entrada-del-hotel-royal.jpg" alt="Entrada del Hotel Royal">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/piscina-exterior.jpg" alt="Piscina exterior">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/spa-y-wellness.jpg" alt="Spa y wellness">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/suite-real.jpg" alt="Suite Real">
+                    </div>
+                </div>
+            </div>
+
+            <div class="banner-texto">
+
+                <h2>Bienvenidos a Hotel Royal</h2>
+
+                <p>
+                    Hospédate en Miraflores, Lima,
+                    <br>
+                    cerca del océano
+                </p>
+
+                <a href="#reservas" class="boton">Reservar ahora</a>
+
+            </div>
+
+        </section>
+
+        <section id="reservas">
+
+            <h2>Reservas rápidas</h2>
+
+            <form class="formulario" action="#reservas">
+
+                <div class="campo">
+                    <label>Fecha de llegada</label>
+                    <input type="date" id="llegada" name="llegada">
+                </div>
+
+                <div class="campo">
+                    <label>Fecha de salida</label>
+                    <input type="date" id="salida" name="salida">
+                </div>
+
+                <div class="campo">
+                    <label>Adultos</label>
+                    <select name="adultos">
+                        <option value="1">1</option>
+                        <option value="2" selected>2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Niños</label>
+                    <select name="ninos">
+                        <option value="0">0</option>
+                        <option value="1" selected>1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <button type="submit">Buscar disponibilidad</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section id="habitaciones">
+
+            <h2>Nuestras habitaciones</h2>
+
+            <div class="hoteles">
+
+                <div class="hotel">
+                    <div class="zoom"><img src="imagenes/habitacion-estandar.jpg" alt="Habitación estándar"></div>
+                    <div class="info">
+                        <h3>Habitación Estándar</h3>
+                        <p class="precio">S/ 450 <small>/noche</small></p>
+                        <a href="#habitaciones" class="enlace">Descubre</a>
+                    </div>
+                    <a href="#habitaciones" class="boton-borde">Ver detalles</a>
+                </div>
+
+                <div class="hotel">
+                    <div class="zoom"><img src="imagenes/habitacion-superior.jpg" alt="Habitación superior"></div>
+                    <div class="info">
+                        <h3>Habitación Superior</h3>
+                        <p class="precio">S/ 675 <small>/noche</small></p>
+                        <a href="#habitaciones" class="enlace">Descubre</a>
+                    </div>
+                    <a href="#habitaciones" class="boton-borde">Ver detalles</a>
+                </div>
+
+                <div class="hotel">
+                    <div class="zoom"><img src="imagenes/suite-real.jpg" alt="Suite Real"></div>
+                    <div class="info">
+                        <h3>Suite Real</h3>
+                        <p class="precio">S/ 1,300 <small>/noche</small></p>
+                        <a href="#habitaciones" class="enlace">Descubre</a>
+                    </div>
+                    <a href="#habitaciones" class="boton-borde">Ver detalles</a>
+                </div>
+
+                <div class="hotel">
+                    <div class="zoom"><img src="imagenes/habitacion-familiar.jpg" alt="Habitación familiar"></div>
+                    <div class="info">
+                        <h3>Habitación Familiar</h3>
+                        <p class="precio">S/ 900 <small>/noche</small></p>
+                        <a href="#habitaciones" class="enlace">Descubre</a>
+                    </div>
+                    <a href="#habitaciones" class="boton-borde">Ver detalles</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="servicios">
+
+            <h2>Servicios exclusivos</h2>
+
+            <div class="servicios">
+
+                <div class="servicio">
+                    <img src="imagenes/piscina-exterior.jpg" alt="Piscina exterior">
+                    <span>Piscina exterior</span>
+                </div>
+
+                <div class="servicio">
+                    <img src="imagenes/gimnasio.jpg" alt="Gimnasio">
+                    <span>Gimnasio 24h</span>
+                </div>
+
+                <div class="servicio">
+                    <img src="imagenes/spa-y-wellness.jpg" alt="Spa y wellness">
+                    <span>Spa &amp; Wellness</span>
+                </div>
+
+                <div class="servicio">
+                    <img src="imagenes/restaurante-gourmet.jpg" alt="Restaurante gourmet">
+                    <span>Restaurante Gourmet</span>
+                </div>
+
+            </div>
+
+            <div class="extras">
+
+                <div class="servicio ancho">
+                    <img src="imagenes/wi-fi-gratis-en-todo-el-hotel.jpg" alt="Wi-Fi gratis en todo el hotel">
+                    <span>Wi-Fi gratis</span>
+                </div>
+
+                <div class="servicio ancho">
+                    <img src="imagenes/servicio-de-habitaciones.png" alt="Servicio de habitaciones">
+                    <span>Servicio de habitaciones</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="galeria">
+
+            <div class="destacado">
+
+                <div class="hotel">
+                    <div class="zoom"><img src="imagenes/habitacion-estandar-2.jpg" alt="Habitación estándar" class="grande"></div>
+                    <div class="info">
+                        <h3>Habitación Estándar</h3>
+                        <p class="precio">S/ 450 <small>/noche</small></p>
+                        <a href="#habitaciones" class="enlace">Descubre</a>
+                    </div>
+                    <a href="#habitaciones" class="boton-borde">Ver detalles</a>
+                </div>
+
+                <div class="lado">
+
+                    <div class="servicio foto">
+                        <img src="imagenes/restaurante-gourmet-del-hotel.jpg" alt="Restaurante gourmet del hotel">
+                        <span>Restaurante del hotel</span>
+                    </div>
+
+                    <div class="contacto" id="contacto">
+                        <p>Av. El Sol 122, Miraflores, Lima<br>(Lima, Perú, cerca del océano)</p>
+                        <p>Tel: <a href="tel:+51144456709">+51 1 445 6709</a><br>
+                            Email: <a href="mailto:reservas@hotelroyal.com">reservas@hotelroyal.com</a></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#inicio" class="logo">Logo</a>
+        <p>&copy; 2026 Hotel Royal. Todos los derechos reservados.</p>
+        <p><a href="https://TU-OTRA-PAGINA.com" target="_blank" rel="noopener" style="color:white">Ver mi otra página</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
